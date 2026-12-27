@@ -1,10 +1,10 @@
 # Divya Shettar
 
-**AI Systems Engineer in the Making | Open-Source Contributor | Software Developer**
+### AI Systems Engineer in the Making | Open-Source Contributor | Software Developer
 
-I build practical AI systems, developer tools, and software solutions that address real-world problems.
+I build practical AI systems, developer tools, and software solutions focused on solving real-world problems.
 
-My interests lie at the intersection of **AI infrastructure, systems engineering, open-source development, and high-performance computing**.
+My interests lie at the intersection of **AI Infrastructure, Systems Engineering, Open-Source Development, and High-Performance Computing**.
 
 I enjoy understanding how software works beneath the surface, from algorithms and operating systems to distributed systems and optimized AI inference.
 
@@ -16,8 +16,8 @@ I enjoy understanding how software works beneath the surface, from algorithms an
 
 - B.Tech in Computer Science & Engineering (Artificial Intelligence), Yenepoya University.
 - Preparing for **Google Summer of Code 2027**.
-- Open-source contributor to **AOSSIE's OrgExplorer** and the **OpenVINO ecosystem**.
-- Interested in **C++, Linux, distributed systems, AI infrastructure, and inference optimization**.
+- Contributing to **AOSSIE's OrgExplorer** and exploring the **OpenVINO ecosystem**.
+- Interested in **C++, Linux, Distributed Systems, AI Infrastructure, and Inference Optimization**.
 - Exploring Generative AI, RAG, Computer Vision, and Edge AI.
 - Tech Vice President at NIAT.
 - National 2nd Runner-up and Team Lead at SheBuilds Hackathon.
@@ -44,15 +44,7 @@ Contributing to **OrgExplorer**, an open-source project.
 - Participating in pull-request reviews and collaborative development.
 - Improving code quality and understanding existing project architecture.
 
-**Contribution:** [Organization Search Pull Request #444](https://github.com/AOSSIE-Org/OrgExplorer/pull/444)
-
-### CodeAlpha | Frontend Development Intern
-
-- Developed responsive web applications using React.
-- Improved component reusability and UI implementation.
-- Worked on frontend development and collaborative workflows.
-
-**Technologies:** React, JavaScript, HTML, CSS
+**Contribution:** [OrgExplorer PR #444](https://github.com/AOSSIE-Org/OrgExplorer/pull/444)
 
 ---
 
@@ -74,25 +66,7 @@ Developed a hybrid information retrieval pipeline combining semantic search and 
 
 **Focus:** Information Retrieval, RAG, LLM Applications
 
-### 2. AI Medicine Scanner
-
-**Python · YOLO · OpenVINO · Computer Vision**
-
-Developed a real-time medicine identification system using computer vision and optimized inference.
-
-**Key Implementations**
-- YOLO-based object detection.
-- Real-time medicine identification.
-- OpenVINO inference optimization.
-- Model benchmarking and evaluation.
-
-**Reported Project Results**
-- 85% accuracy.
-- 30+ images processed per second.
-
-**Focus:** Computer Vision, Edge AI, Inference Optimization
-
-### 3. SheGuardX
+### 2. SheGuardX
 
 **JavaScript · Software Development**
 
@@ -149,16 +123,4 @@ I actively practice algorithmic problem-solving and competitive programming.
 
 ## GitHub Statistics
 
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=divya5623&show_icons=true&theme=transparent&hide_border=true"
-    alt="GitHub Statistics"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=divya5623&layout=compact&theme=transparent&hide_border=true"
-    alt="Most Used Languages"
-  />
-</p>
+![GitHub Statistics](https://github-readme-stats.vercel.app/api?username=divya5623&show_icons=true&theme=
