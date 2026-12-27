@@ -1,152 +1,70 @@
-# Hi there, I'm Divya Shettar! 👋
+# Divya Shettar
 
-### AI Systems Engineer in the Making | Open-Source Contributor | Software Developer
+**AI Systems Engineer in the Making | Open-Source Contributor | Software Developer**
 
-I build practical AI systems, developer tools, and software solutions
-focused on solving real-world problems.
+I build practical AI systems, developer tools, and software solutions that address real-world problems.
 
-Currently exploring **AI Infrastructure, Systems Engineering,
-Open-Source Development, and High-Performance Computing**.
+My interests lie at the intersection of **AI infrastructure, systems engineering, open-source development, and high-performance computing**.
 
-I'm passionate about understanding how software works beneath the
-surface, from algorithms and operating systems to distributed systems
-and AI inference.
+I enjoy understanding how software works beneath the surface, from algorithms and operating systems to distributed systems and optimized AI inference.
 
-📍 India | 🎓 B.Tech CSE (Artificial Intelligence)
-
-### 🌐 Connect With Me
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-blue?style=for-the-badge)](https://my-portfolio-d7hh.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/divya-shettar-258078370/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/divya5623)
+[Portfolio](https://my-portfolio-d7hh.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/divya-shettar-258078370/) · [GitHub](https://github.com/divya5623)
 
 ---
 
-## 👩‍💻 About Me
+## About Me
 
-- 🎓 B.Tech Computer Science & Engineering (Artificial Intelligence), Yenepoya University.
-- 🌱 Actively preparing for **Google Summer of Code 2027**.
-- 🔧 Contributing to open-source projects, including **AOSSIE's OrgExplorer**.
-- 🤖 Exploring AI, Generative AI, RAG, Computer Vision, and Edge AI.
-- ⚙️ Interested in C++, Linux, Distributed Systems, and AI Infrastructure.
-- 🏆 **SheBuilds Hackathon:** National 2nd Runner-up, Team Lead.
-- 👩‍💻 **Tech Vice President at NIAT**.
-- 🚀 Passionate about building scalable AI systems and developer tools.
+- B.Tech in Computer Science & Engineering (Artificial Intelligence), Yenepoya University.
+- Preparing for **Google Summer of Code 2027**.
+- Open-source contributor to **AOSSIE's OrgExplorer** and the **OpenVINO ecosystem**.
+- Interested in **C++, Linux, distributed systems, AI infrastructure, and inference optimization**.
+- Exploring Generative AI, RAG, Computer Vision, and Edge AI.
+- Tech Vice President at NIAT.
+- National 2nd Runner-up and Team Lead at SheBuilds Hackathon.
 
 ---
 
-## 🚀 Open Source & Experience
+## Open Source & Experience
 
-### 🔹 Open Source Contributor | OpenVINO Ecosystem
+### OpenVINO Ecosystem | Open-Source Contributor
+
+Worked on AI model optimization and inference workflows.
 
 - Built AI optimization demonstrations using YOLOv8, BERT, and MobileNetV3.
-- Explored model conversion, inference optimization, and Edge AI deployment.
-- Worked with model benchmarking and deployment workflows.
-- Gained experience with high-performance AI inference.
+- Explored model conversion, benchmarking, and inference optimization.
+- Worked with deployment workflows for edge AI applications.
 
 **Technologies:** Python, OpenVINO, YOLOv8, BERT, MobileNetV3
 
-### 🔹 Open Source Contributor | AOSSIE
+### AOSSIE | Open-Source Contributor
 
-**Project:** OrgExplorer
+Contributing to **OrgExplorer**, an open-source project.
 
-- Contributing to the OrgExplorer open-source project.
 - Working on organization search functionality.
 - Participating in pull-request reviews and collaborative development.
-- Improving practical understanding of Git and GitHub workflows.
+- Improving code quality and understanding existing project architecture.
 
-🔗 [View My Contribution](https://github.com/AOSSIE-Org/OrgExplorer/pull/444)
+**Contribution:** [Organization Search Pull Request #444](https://github.com/AOSSIE-Org/OrgExplorer/pull/444)
 
-### 🔹 Frontend Development Intern | CodeAlpha
+### CodeAlpha | Frontend Development Intern
 
 - Developed responsive web applications using React.
 - Improved component reusability and UI implementation.
-- Worked on practical frontend development projects.
-- Gained experience with collaborative software development.
+- Worked on frontend development and collaborative workflows.
 
 **Technologies:** React, JavaScript, HTML, CSS
 
 ---
 
-## 🛠️ Technical Skills
+## Selected Projects
 
-### Programming Languages
+### 1. Semantic Search & RAG Pipeline
 
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+**Python · FAISS · BM25 · LangChain · LLMs**
 
-### AI / Machine Learning
+Developed a hybrid information retrieval pipeline combining semantic search and keyword-based retrieval.
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![OpenVINO](https://img.shields.io/badge/OpenVINO-0071C5?style=for-the-badge)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
-![Hugging Face](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-
-**Additional Skills:**
-- Machine Learning
-- Deep Learning
-- Generative AI
-- Large Language Models
-- Retrieval-Augmented Generation
-- Computer Vision
-- Edge AI
-- Model Optimization
-- AI Inference
-
-### Backend Development
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-
-### Frontend Development
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
-
-### Databases
-
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### Developer Tools & Infrastructure
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge)
-
-### Core Computer Science
-
-- Data Structures & Algorithms
-- Object-Oriented Programming
-- Database Management Systems
-- Operating Systems
-- Computer Networks
-- Distributed Systems Fundamentals
-- Systems Programming
-
----
-
-## 💻 Featured Projects
-
-### 🔍 1. Semantic Search & RAG Pipeline
-
-**Tech Stack:** Python, FAISS, BM25, LangChain, LLMs
-
-Developed a hybrid information retrieval pipeline combining
-semantic search and keyword-based retrieval.
-
-**Key Features:**
+**Key Implementations**
 - Dense vector retrieval using FAISS.
 - Keyword-based retrieval using BM25.
 - Cross-encoder reranking.
@@ -156,147 +74,91 @@ semantic search and keyword-based retrieval.
 
 **Focus:** Information Retrieval, RAG, LLM Applications
 
----
+### 2. AI Medicine Scanner
 
-### 💊 2. AI Medicine Scanner
+**Python · YOLO · OpenVINO · Computer Vision**
 
-**Tech Stack:** Python, YOLO, OpenVINO, Computer Vision
+Developed a real-time medicine identification system using computer vision and optimized inference.
 
-Developed a real-time AI-powered medicine identification system.
-
-**Key Features:**
+**Key Implementations**
 - YOLO-based object detection.
 - Real-time medicine identification.
 - OpenVINO inference optimization.
-- Model benchmarking.
+- Model benchmarking and evaluation.
 
-**Project Benchmarks:**
+**Reported Project Results**
 - 85% accuracy.
-- 30+ images/second throughput.
+- 30+ images processed per second.
 
 **Focus:** Computer Vision, Edge AI, Inference Optimization
 
----
+### 3. SheGuardX
 
-### 📈 3. QuantAI
+**JavaScript · Software Development**
 
-**Tech Stack:** Python, React, FastAPI, PyTorch
+A technology project focused on developing practical solutions for women's safety.
 
-Building an AI-powered quantitative finance platform.
-
-**Areas of Development:**
-- Financial forecasting.
-- Portfolio optimization.
-- Risk analysis.
-- Machine learning for financial data.
-- Interactive financial dashboards.
-
-**Status:** In Development
-
----
-
-### 🛡️ 4. SheGuardX
-
-**Tech Stack:** JavaScript, Software Development
-
-A technology project focused on women's safety.
-
-**Focus Areas:**
+**Focus**
 - Safety-oriented software solutions.
 - User-focused application development.
-- Practical technology for social impact.
+- Technology for social impact.
 
 ---
 
-## 🧠 Competitive Programming
+## Technical Skills
 
-I actively practice Data Structures and Algorithms to strengthen
-my problem-solving abilities.
-
-- ⚔️ LeetCode Knight
-- 📊 Contest Rating: 2,026
-- 💻 1,000+ DSA Problems Solved
-- 🧩 Focused on algorithms and competitive programming.
-
-**Topics:**
-- Arrays and Strings
-- Binary Search
-- Trees and Graphs
-- Dynamic Programming
-- Greedy Algorithms
-- Recursion and Backtracking
+| Category | Technologies |
+|----------|--------------|
+| Programming Languages | C++, C, Python, Java, JavaScript, SQL |
+| AI / Machine Learning | PyTorch, YOLO, OpenCV, OpenVINO, RAG, LLMs |
+| Backend Development | FastAPI, Flask, Node.js, Express |
+| Frontend Development | React, JavaScript, HTML, CSS |
+| Databases | SQL, MongoDB |
+| Developer Tools | Git, GitHub, Docker, Linux |
+| Cloud | AWS Fundamentals |
+| Core Computer Science | DSA, OOP, DBMS, Operating Systems, Networking |
+| Areas of Interest | Distributed Systems, AI Infrastructure, Systems Programming |
 
 ---
 
-## 🏆 Leadership & Achievements
+## Competitive Programming
+
+I actively practice algorithmic problem-solving and competitive programming.
+
+- **LeetCode Knight**
+- **Contest Rating:** 2,026
+- **Problems Solved:** 1,000+
+- **Primary Language:** C++
+
+**Core Topics:** Arrays, Strings, Trees, Graphs, Dynamic Programming, Greedy Algorithms, Binary Search, and Backtracking.
+
+---
+
+## Leadership & Achievements
 
 | Achievement | Recognition |
 |-------------|-------------|
-| SheBuilds Hackathon | National 2nd Runner-up |
-| SheBuilds Hackathon | Team Lead |
+| SheBuilds Hackathon | National 2nd Runner-up, Team Lead |
 | Big Code 2026 | Selected |
 | Smart India Hackathon | Internal Selection |
 | NIAT | Tech Vice President |
-| Aspire Leaders Program | Cohort 4, 2026 |
-| Competitive Programming | LeetCode Knight |
+| Aspire Leaders Program | Selected, Cohort 4 (2026) |
+| LeetCode | Knight |
 
 ---
 
-## 📊 GitHub Statistics
+## GitHub Statistics
 
-![Divya's GitHub Stats](https://github-readme-stats.vercel.app/api?username=divya5623&show_icons=true&theme=transparent&hide_border=true&rank_icon=github)
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=divya5623&show_icons=true&theme=transparent&hide_border=true"
+    alt="GitHub Statistics"
+  />
+</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=divya5623&layout=compact&theme=transparent&hide_border=true)
-
----
-
-## 🎯 Current Focus
-
-### Google Summer of Code 2027
-
-Actively preparing for GSoC 2027 by contributing to
-open-source projects and strengthening engineering fundamentals.
-
-**Current Priorities:**
-
-- Contributing to meaningful open-source projects.
-- Improving C++ and Linux systems programming skills.
-- Exploring high-performance AI inference.
-- Learning distributed systems and AI infrastructure.
-- Building scalable software systems.
-- Developing practical developer tools.
-- Strengthening algorithmic problem-solving skills.
-
----
-
-## 🤝 Let's Connect
-
-I'm always interested in collaborating on:
-
-- Open-source software
-- AI and Machine Learning
-- Developer Tools
-- Systems Engineering
-- AI Infrastructure
-- Social Impact Technology
-
-📩 **Reach Out:**
-
-- 🌐 [Portfolio](https://my-portfolio-d7hh.vercel.app/)
-- 💼 [LinkedIn](https://www.linkedin.com/in/divya-shettar-258078370/)
-- 💻 [GitHub](https://github.com/divya5623)
-
----
-
-### 💡 My Philosophy
-
-> Building. Contributing. Learning. Improving.
-
-I believe great engineering comes from curiosity,
-consistent practice, and building systems that solve
-meaningful problems.
-
-**Always open to meaningful open-source collaboration
-and engineering challenges.**
-
-⭐ Thanks for visiting my profile!
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=divya5623&layout=compact&theme=transparent&hide_border=true"
+    alt="Most Used Languages"
+  />
+</p>
